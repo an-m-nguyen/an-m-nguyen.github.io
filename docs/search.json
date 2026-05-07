@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "An Nguyen",
+    "section": "",
+    "text": "Programming: Python, Swift, C++, and SQL\nWeb Technologies: HTML5, CSS3, React, Node.js, Express, and MongoDB\nData & Tools: Pandas, NumPy, scikit-learn, Tableau, Git, and Google Cloud Platform"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "An Nguyen",
+    "section": "",
+    "text": "Programming: Python, Swift, C++, and SQL\nWeb Technologies: HTML5, CSS3, React, Node.js, Express, and MongoDB\nData & Tools: Pandas, NumPy, scikit-learn, Tableau, Git, and Google Cloud Platform"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "An Nguyen",
+    "section": "Education",
+    "text": "Education\n\nUniversity of Colorado Denver — B.S. in Computer Science and Engineering Administration, Minor in Data Science and Mathematics. Expected graduation: Spring 2026.\nCertifications: NVIDIA AI for Anomaly Detection; NVIDIA Natural Language Processing Applications.\nRelevant Coursework: Data Wrangling & Visualization, Data Science, Machine Learning, and Mathematics."
+  },
+  {
+    "objectID": "hobbies.html",
+    "href": "hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "When I’m not coding or in class, I spend my time on a few things that keep me energized and curious."
+  },
+  {
+    "objectID": "hobbies.html#pickleball",
+    "href": "hobbies.html#pickleball",
+    "title": "Hobbies",
+    "section": "Pickleball",
+    "text": "Pickleball\nPickleball has become one of my favorite ways to stay active. I love the mix of strategy and quick reflexes — every game feels different depending on who you’re playing with. I’d call myself a solid intermediate player at this point, and I’m always looking for people to rally with on the weekends."
+  },
+  {
+    "objectID": "hobbies.html#concerts",
+    "href": "hobbies.html#concerts",
+    "title": "Hobbies",
+    "section": "Concerts",
+    "text": "Concerts\nThere’s nothing like the energy of a live show. I try to catch concerts whenever I can — anything from indie acts at small venues to bigger tours when they come through Denver. Live music is one of those experiences that’s impossible to replicate, and I always come away from a good show feeling recharged."
+  },
+  {
+    "objectID": "hobbies.html#hackathons",
+    "href": "hobbies.html#hackathons",
+    "title": "Hobbies",
+    "section": "Hackathons",
+    "text": "Hackathons\nHackathons are where my technical skills meet my love of building things under pressure. I helped launch CU Denver’s first hackathon through D Incuvator, and I’ve competed in several myself. The 24- to 48-hour sprint of going from idea to working prototype is exhausting in the best way — and I’ve met some of my closest collaborators through these events."
+  }
+]

@@ -1,0 +1,19 @@
+---
+title: "Hobbies"
+---
+
+When I'm not coding or in class, I spend my time on a few things that keep me energized and curious.
+
+## Pickleball
+
+Pickleball has become one of my favorite ways to stay active. I love the mix of strategy and quick reflexes — every game feels different depending on who you're playing with. I'd call myself a solid intermediate player at this point, and I'm always looking for people to rally with on the weekends.
+
+## Concerts
+
+There's nothing like the energy of a live show. I try to catch concerts whenever I can — anything from indie acts at small venues to bigger tours when they come through Denver. Live music is one of those experiences that's impossible to replicate, and I always come away from a good show feeling recharged.
+
+![](concert.JPEG){width="70%"}
+
+## Hackathons
+
+Hackathons are where my technical skills meet my love of building things under pressure. I helped launch CU Denver's first hackathon through D Incuvator, and I've competed in several myself. The 24- to 48-hour sprint of going from idea to working prototype is exhausting in the best way — and I've met some of my closest collaborators through these events.

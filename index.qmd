@@ -1,0 +1,28 @@
+---
+title: "An Nguyen"
+about:
+  template: solana
+  image: annguyen.jpeg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:anmnguyen.co@gmail.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/an-nguyenn/
+    - icon: github
+      text: GitHub
+      href: https://github.com/an-m-nguyen
+---
+
+## Skills
+
+- **Programming:** Python, Swift, C++, and SQL
+- **Web Technologies:** HTML5, CSS3, React, Node.js, Express, and MongoDB
+- **Data & Tools:** Pandas, NumPy, scikit-learn, Tableau, Git, and Google Cloud Platform
+
+## Education
+
+- **University of Colorado Denver** — B.S. in Computer Science and Engineering Administration, Minor in Data Science and Mathematics. Expected graduation: Spring 2026.
+- **Certifications:** NVIDIA AI for Anomaly Detection; NVIDIA Natural Language Processing Applications.
+- **Relevant Coursework:** Data Wrangling & Visualization, Data Science, Machine Learning, and Mathematics.
